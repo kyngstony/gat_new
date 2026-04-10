@@ -1,0 +1,70 @@
+defaults:
+  # - hydra/job_logging: colorlog
+  - _self_
+
+experiment:
+  seed: 42
+  device: auto
+  max_steps: 10000
+  log_every_n_steps: 1
+  log_file: logs/train.log
+
+constellation:
+  tle_path: data/starlink_tle.txt
+  propagation_dt_s: 10
+  min_elevation_deg: 25.0
+  inter_sat_distance_km: 1580
+  max_neighbors: 4
+
+env:
+  num_satellites: 512
+  num_ground_stations: 20
+  num_users: 400
+  request_batch: 8
+  visibility_horizon_s: 600
+  resource_model:
+    cpu_capacity: 32.0
+    mem_capacity: 48.0
+    throughput_gbps: 10.0
+    heat_threshold: 0.85
+  sfc:
+    max_length: 4
+    catalog: [fw, dpi, compress, cache, ai]
+    max_per_satellite: 2
+  routing:
+    candidate_paths: 6
+    max_hops: 6
+
+model:
+  sat_input_dim: 8
+  svc_input_dim: 4
+  hidden_dim: 128
+  gat_heads: 4
+  dropout: 0.1
+
+ppo:
+  gamma: 0.985
+  gae_lambda: 0.9
+  clip_coef: 0.2
+  entropy_coef: 0.005
+  value_coef: 0.5
+  learning_rate: 3e-4
+  batch_size: 256
+  minibatch_size: 64
+  epochs: 4
+
+ray:
+  num_workers: 4
+  rollout_steps: 128
+  num_cpus_per_worker: 1
+  num_gpus_per_worker: 0
+
+multi_objective:
+  satisfaction_weight: 0.6
+  load_balance_weight: 0.4
+  adaptive_tau: 0.9
+
+hydra:
+  run:
+    dir: .
+  output_subdir: null

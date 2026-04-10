@@ -1,0 +1,121 @@
+2025-11-11 17:20:48,485 | INFO | Starting training with config overrides: {'experiment': {'seed': 42, 'device': 'auto', 'max_steps': 10000, 'log_every_n_steps': 1, 'log_file': 'logs/train.log'}, 'constellation': {'tle_path': 'data/starlink_tle.txt', 'propagation_dt_s': 10, 'min_elevation_deg': 25.0, 'inter_sat_distance_km': 1580, 'max_neighbors': 4}, 'env': {'num_satellites': 512, 'num_ground_stations': 20, 'num_users': 400, 'request_batch': 8, 'visibility_horizon_s': 600, 'resource_model': {'cpu_capacity': 32.0, 'mem_capacity': 48.0, 'throughput_gbps': 10.0, 'heat_threshold': 0.85}, 'sfc': {'max_length': 4, 'catalog': ['fw', 'dpi', 'compress', 'cache', 'ai'], 'max_per_satellite': 2}, 'routing': {'candidate_paths': 6, 'max_hops': 6}}, 'model': {'sat_input_dim': 8, 'svc_input_dim': 4, 'hidden_dim': 128, 'gat_heads': 4, 'dropout': 0.1}, 'ppo': {'gamma': 0.985, 'gae_lambda': 0.9, 'clip_coef': 0.2, 'entropy_coef': 0.005, 'value_coef': 0.5, 'learning_rate': 0.0003, 'batch_size': 256, 'minibatch_size': 64, 'epochs': 4}, 'ray': {'num_workers': 4, 'rollout_steps': 128, 'num_cpus_per_worker': 1, 'num_gpus_per_worker': 0}, 'multi_objective': {'satisfaction_weight': 0.6, 'load_balance_weight': 0.4, 'adaptive_tau': 0.9}}
+2025-11-11 17:21:07,177 | INFO | [multi_objective] weights={'satisfaction': 0.56, 'load_balance': 0.44}
+2025-11-11 17:21:14,766 | INFO | [loss] policy_loss=0.117044 value_loss=1.800332 buffer_size=0
+2025-11-11 17:21:14,766 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:21:20,490 | INFO | [multi_objective] weights={'satisfaction': 0.524, 'load_balance': 0.476}
+2025-11-11 17:21:27,206 | INFO | [loss] policy_loss=0.031549 value_loss=2.724405 buffer_size=0
+2025-11-11 17:21:27,206 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:21:33,115 | INFO | [multi_objective] weights={'satisfaction': 0.4916, 'load_balance': 0.5084}
+2025-11-11 17:21:39,474 | INFO | [loss] policy_loss=0.055170 value_loss=3.353392 buffer_size=0
+2025-11-11 17:21:39,475 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:21:45,330 | INFO | [multi_objective] weights={'satisfaction': 0.4624, 'load_balance': 0.5376}
+2025-11-11 17:21:51,948 | INFO | [loss] policy_loss=0.253926 value_loss=3.540221 buffer_size=0
+2025-11-11 17:21:51,949 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:21:57,669 | INFO | [multi_objective] weights={'satisfaction': 0.4362, 'load_balance': 0.5638}
+2025-11-11 17:22:04,434 | INFO | [loss] policy_loss=0.155832 value_loss=3.520494 buffer_size=0
+2025-11-11 17:22:04,434 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:22:09,964 | INFO | [multi_objective] weights={'satisfaction': 0.4126, 'load_balance': 0.5874}
+2025-11-11 17:22:16,619 | INFO | [loss] policy_loss=0.196750 value_loss=3.783755 buffer_size=0
+2025-11-11 17:22:16,619 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:22:22,368 | INFO | [multi_objective] weights={'satisfaction': 0.3913, 'load_balance': 0.6087}
+2025-11-11 17:22:29,047 | INFO | [loss] policy_loss=0.150302 value_loss=3.898730 buffer_size=0
+2025-11-11 17:22:29,047 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:22:34,770 | INFO | [multi_objective] weights={'satisfaction': 0.3722, 'load_balance': 0.6278}
+2025-11-11 17:22:41,311 | INFO | [loss] policy_loss=0.131855 value_loss=3.280709 buffer_size=0
+2025-11-11 17:22:41,312 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:22:47,412 | INFO | [multi_objective] weights={'satisfaction': 0.355, 'load_balance': 0.645}
+2025-11-11 17:22:53,826 | INFO | [loss] policy_loss=0.036167 value_loss=2.841897 buffer_size=0
+2025-11-11 17:22:53,826 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:22:59,728 | INFO | [multi_objective] weights={'satisfaction': 0.3395, 'load_balance': 0.6605}
+2025-11-11 17:23:06,282 | INFO | [loss] policy_loss=0.018239 value_loss=2.332108 buffer_size=0
+2025-11-11 17:23:06,282 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:23:12,259 | INFO | [multi_objective] weights={'satisfaction': 0.3255, 'load_balance': 0.6745}
+2025-11-11 17:23:18,751 | INFO | [loss] policy_loss=0.092194 value_loss=4.175762 buffer_size=0
+2025-11-11 17:23:18,752 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:23:24,520 | INFO | [multi_objective] weights={'satisfaction': 0.313, 'load_balance': 0.687}
+2025-11-11 17:23:47,076 | INFO | Starting training with config overrides: {'experiment': {'seed': 42, 'device': 'auto', 'max_steps': 10000, 'log_every_n_steps': 1, 'log_file': 'logs/train.log'}, 'constellation': {'tle_path': 'data/starlink_tle.txt', 'propagation_dt_s': 10, 'min_elevation_deg': 25.0, 'inter_sat_distance_km': 1580, 'max_neighbors': 4}, 'env': {'num_satellites': 512, 'num_ground_stations': 20, 'num_users': 400, 'request_batch': 8, 'visibility_horizon_s': 600, 'resource_model': {'cpu_capacity': 32.0, 'mem_capacity': 48.0, 'throughput_gbps': 10.0, 'heat_threshold': 0.85}, 'sfc': {'max_length': 4, 'catalog': ['fw', 'dpi', 'compress', 'cache', 'ai'], 'max_per_satellite': 2}, 'routing': {'candidate_paths': 6, 'max_hops': 6}}, 'model': {'sat_input_dim': 8, 'svc_input_dim': 4, 'hidden_dim': 128, 'gat_heads': 4, 'dropout': 0.1}, 'ppo': {'gamma': 0.985, 'gae_lambda': 0.9, 'clip_coef': 0.2, 'entropy_coef': 0.005, 'value_coef': 0.5, 'learning_rate': 0.0003, 'batch_size': 256, 'minibatch_size': 64, 'epochs': 4}, 'ray': {'num_workers': 4, 'rollout_steps': 128, 'num_cpus_per_worker': 1, 'num_gpus_per_worker': 0}, 'multi_objective': {'satisfaction_weight': 0.6, 'load_balance_weight': 0.4, 'adaptive_tau': 0.9}}
+2025-11-11 17:25:31,729 | INFO | [multi_objective] weights={'satisfaction': 0.56, 'load_balance': 0.44}
+2025-11-11 17:25:39,446 | INFO | [loss] policy_loss=0.117044 value_loss=1.920284 buffer_size=0
+2025-11-11 17:25:39,447 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 17:25:45,251 | INFO | [multi_objective] weights={'satisfaction': 0.524, 'load_balance': 0.476}
+2025-11-11 17:27:54,794 | INFO | Starting training with config overrides: {'experiment': {'seed': 42, 'device': 'auto', 'max_steps': 10000, 'log_every_n_steps': 1, 'log_file': 'logs/train.log'}, 'constellation': {'tle_path': 'data/starlink_tle.txt', 'propagation_dt_s': 10, 'min_elevation_deg': 25.0, 'inter_sat_distance_km': 1580, 'max_neighbors': 4}, 'env': {'num_satellites': 512, 'num_ground_stations': 20, 'num_users': 400, 'request_batch': 8, 'visibility_horizon_s': 600, 'resource_model': {'cpu_capacity': 32.0, 'mem_capacity': 48.0, 'throughput_gbps': 10.0, 'heat_threshold': 0.85}, 'sfc': {'max_length': 4, 'catalog': ['fw', 'dpi', 'compress', 'cache', 'ai'], 'max_per_satellite': 2}, 'routing': {'candidate_paths': 6, 'max_hops': 6}}, 'model': {'sat_input_dim': 8, 'svc_input_dim': 4, 'hidden_dim': 128, 'gat_heads': 4, 'dropout': 0.1}, 'ppo': {'gamma': 0.985, 'gae_lambda': 0.9, 'clip_coef': 0.2, 'entropy_coef': 0.005, 'value_coef': 0.5, 'learning_rate': 0.0003, 'batch_size': 256, 'minibatch_size': 64, 'epochs': 4}, 'ray': {'num_workers': 4, 'rollout_steps': 128, 'num_cpus_per_worker': 1, 'num_gpus_per_worker': 0}, 'multi_objective': {'satisfaction_weight': 0.6, 'load_balance_weight': 0.4, 'adaptive_tau': 0.9}}
+2025-11-11 17:30:32,624 | INFO | Starting training with config overrides: {'experiment': {'seed': 42, 'device': 'auto', 'max_steps': 10000, 'log_every_n_steps': 1, 'log_file': 'logs/train.log'}, 'constellation': {'tle_path': 'data/starlink_tle.txt', 'propagation_dt_s': 10, 'min_elevation_deg': 25.0, 'inter_sat_distance_km': 1580, 'max_neighbors': 4}, 'env': {'num_satellites': 512, 'num_ground_stations': 20, 'num_users': 400, 'request_batch': 8, 'visibility_horizon_s': 600, 'resource_model': {'cpu_capacity': 32.0, 'mem_capacity': 48.0, 'throughput_gbps': 10.0, 'heat_threshold': 0.85}, 'sfc': {'max_length': 4, 'catalog': ['fw', 'dpi', 'compress', 'cache', 'ai'], 'max_per_satellite': 2}, 'routing': {'candidate_paths': 6, 'max_hops': 6}}, 'model': {'sat_input_dim': 8, 'svc_input_dim': 4, 'hidden_dim': 128, 'gat_heads': 4, 'dropout': 0.1}, 'ppo': {'gamma': 0.985, 'gae_lambda': 0.9, 'clip_coef': 0.2, 'entropy_coef': 0.005, 'value_coef': 0.5, 'learning_rate': 0.0003, 'batch_size': 256, 'minibatch_size': 64, 'epochs': 4}, 'ray': {'num_workers': 4, 'rollout_steps': 128, 'num_cpus_per_worker': 1, 'num_gpus_per_worker': 0}, 'multi_objective': {'satisfaction_weight': 0.6, 'load_balance_weight': 0.4, 'adaptive_tau': 0.9}}
+2025-11-11 18:16:35,955 | INFO | Starting training with config overrides: {'experiment': {'seed': 42, 'device': 'auto', 'max_steps': 10000, 'log_every_n_steps': 1, 'log_file': 'logs/train.log'}, 'constellation': {'tle_path': 'data/starlink_tle.txt', 'propagation_dt_s': 10, 'min_elevation_deg': 25.0, 'inter_sat_distance_km': 1580, 'max_neighbors': 4}, 'env': {'num_satellites': 512, 'num_ground_stations': 20, 'num_users': 400, 'request_batch': 8, 'visibility_horizon_s': 600, 'resource_model': {'cpu_capacity': 32.0, 'mem_capacity': 48.0, 'throughput_gbps': 10.0, 'heat_threshold': 0.85}, 'sfc': {'max_length': 4, 'catalog': ['fw', 'dpi', 'compress', 'cache', 'ai'], 'max_per_satellite': 2}, 'routing': {'candidate_paths': 6, 'max_hops': 6}}, 'model': {'sat_input_dim': 8, 'svc_input_dim': 4, 'hidden_dim': 128, 'gat_heads': 4, 'dropout': 0.1}, 'ppo': {'gamma': 0.985, 'gae_lambda': 0.9, 'clip_coef': 0.2, 'entropy_coef': 0.005, 'value_coef': 0.5, 'learning_rate': 0.0003, 'batch_size': 256, 'minibatch_size': 64, 'epochs': 4}, 'ray': {'num_workers': 4, 'rollout_steps': 128, 'num_cpus_per_worker': 1, 'num_gpus_per_worker': 0}, 'multi_objective': {'satisfaction_weight': 0.6, 'load_balance_weight': 0.4, 'adaptive_tau': 0.9}}
+2025-11-11 18:16:56,341 | INFO | [multi_objective] weights={'satisfaction': 0.56, 'load_balance': 0.44}
+2025-11-11 18:17:05,224 | INFO | [loss] policy_loss=0.099066 value_loss=1.333735 buffer_size=0
+2025-11-11 18:17:05,224 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:17:11,045 | INFO | [multi_objective] weights={'satisfaction': 0.524, 'load_balance': 0.476}
+2025-11-11 18:17:18,022 | INFO | [loss] policy_loss=0.006013 value_loss=2.698844 buffer_size=0
+2025-11-11 18:17:18,023 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:17:23,899 | INFO | [multi_objective] weights={'satisfaction': 0.4916, 'load_balance': 0.5084}
+2025-11-11 18:17:30,685 | INFO | [loss] policy_loss=0.020435 value_loss=3.164291 buffer_size=0
+2025-11-11 18:17:30,685 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:17:36,648 | INFO | [multi_objective] weights={'satisfaction': 0.4624, 'load_balance': 0.5376}
+2025-11-11 18:17:43,304 | INFO | [loss] policy_loss=0.210191 value_loss=3.460694 buffer_size=0
+2025-11-11 18:17:43,305 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:17:48,896 | INFO | [multi_objective] weights={'satisfaction': 0.4362, 'load_balance': 0.5638}
+2025-11-11 18:17:55,789 | INFO | [loss] policy_loss=0.098922 value_loss=3.323758 buffer_size=0
+2025-11-11 18:17:55,789 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:18:01,761 | INFO | [multi_objective] weights={'satisfaction': 0.4126, 'load_balance': 0.5874}
+2025-11-11 18:18:08,435 | INFO | [loss] policy_loss=0.133821 value_loss=3.650347 buffer_size=0
+2025-11-11 18:18:08,435 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:18:14,094 | INFO | [multi_objective] weights={'satisfaction': 0.3913, 'load_balance': 0.6087}
+2025-11-11 18:18:20,528 | INFO | [loss] policy_loss=0.083752 value_loss=3.856079 buffer_size=0
+2025-11-11 18:18:20,528 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:18:26,202 | INFO | [multi_objective] weights={'satisfaction': 0.3722, 'load_balance': 0.6278}
+2025-11-11 18:18:32,651 | INFO | [loss] policy_loss=0.046507 value_loss=3.244917 buffer_size=0
+2025-11-11 18:18:32,651 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:18:38,257 | INFO | [multi_objective] weights={'satisfaction': 0.355, 'load_balance': 0.645}
+2025-11-11 18:18:44,968 | INFO | [loss] policy_loss=-0.052999 value_loss=2.839667 buffer_size=0
+2025-11-11 18:18:44,968 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:18:50,629 | INFO | [multi_objective] weights={'satisfaction': 0.3395, 'load_balance': 0.6605}
+2025-11-11 18:18:57,102 | INFO | [loss] policy_loss=-0.072172 value_loss=2.314260 buffer_size=0
+2025-11-11 18:18:57,102 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:19:02,761 | INFO | [multi_objective] weights={'satisfaction': 0.3255, 'load_balance': 0.6745}
+2025-11-11 18:19:09,074 | INFO | [loss] policy_loss=0.024438 value_loss=4.173019 buffer_size=0
+2025-11-11 18:19:09,074 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:19:14,728 | INFO | [multi_objective] weights={'satisfaction': 0.313, 'load_balance': 0.687}
+2025-11-11 18:19:21,109 | INFO | [loss] policy_loss=-0.034420 value_loss=2.007631 buffer_size=0
+2025-11-11 18:19:21,110 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:19:26,721 | INFO | [multi_objective] weights={'satisfaction': 0.3017, 'load_balance': 0.6983}
+2025-11-11 18:19:33,341 | INFO | [loss] policy_loss=0.168768 value_loss=4.646511 buffer_size=0
+2025-11-11 18:19:33,341 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:19:39,098 | INFO | [multi_objective] weights={'satisfaction': 0.2915, 'load_balance': 0.7085}
+2025-11-11 18:19:45,752 | INFO | [loss] policy_loss=-0.047953 value_loss=1.679890 buffer_size=0
+2025-11-11 18:19:45,752 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:19:51,199 | INFO | [multi_objective] weights={'satisfaction': 0.2824, 'load_balance': 0.7176}
+2025-11-11 18:19:57,793 | INFO | [loss] policy_loss=0.066190 value_loss=3.090539 buffer_size=0
+2025-11-11 18:19:57,794 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:20:03,484 | INFO | [multi_objective] weights={'satisfaction': 0.2741, 'load_balance': 0.7259}
+2025-11-11 18:20:09,895 | INFO | [loss] policy_loss=-0.083584 value_loss=1.297962 buffer_size=0
+2025-11-11 18:20:09,895 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:20:15,516 | INFO | [multi_objective] weights={'satisfaction': 0.2667, 'load_balance': 0.7333}
+2025-11-11 18:20:22,042 | INFO | [loss] policy_loss=0.250640 value_loss=12.716114 buffer_size=0
+2025-11-11 18:20:22,043 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:20:27,831 | INFO | [multi_objective] weights={'satisfaction': 0.26, 'load_balance': 0.74}
+2025-11-11 18:20:34,476 | INFO | [loss] policy_loss=-0.027622 value_loss=2.796115 buffer_size=0
+2025-11-11 18:20:34,476 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:20:40,360 | INFO | [multi_objective] weights={'satisfaction': 0.254, 'load_balance': 0.746}
+2025-11-11 18:20:46,649 | INFO | [loss] policy_loss=-0.039687 value_loss=2.396290 buffer_size=0
+2025-11-11 18:20:46,649 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:20:52,379 | INFO | [multi_objective] weights={'satisfaction': 0.2486, 'load_balance': 0.7514}
+2025-11-11 18:20:58,890 | INFO | [loss] policy_loss=-0.034368 value_loss=2.223988 buffer_size=0
+2025-11-11 18:20:58,890 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:21:04,518 | INFO | [multi_objective] weights={'satisfaction': 0.2438, 'load_balance': 0.7562}
+2025-11-11 18:21:11,005 | INFO | [loss] policy_loss=-0.032588 value_loss=3.753806 buffer_size=0
+2025-11-11 18:21:11,005 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:21:16,712 | INFO | [multi_objective] weights={'satisfaction': 0.2394, 'load_balance': 0.7606}
+2025-11-11 18:21:23,089 | INFO | [loss] policy_loss=0.025721 value_loss=6.610456 buffer_size=0
+2025-11-11 18:21:23,089 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:21:28,818 | INFO | [multi_objective] weights={'satisfaction': 0.2355, 'load_balance': 0.7645}
+2025-11-11 18:21:35,326 | INFO | [loss] policy_loss=-0.056772 value_loss=2.664255 buffer_size=0
+2025-11-11 18:21:35,326 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:21:40,952 | INFO | [multi_objective] weights={'satisfaction': 0.2319, 'load_balance': 0.7681}
+2025-11-11 18:21:47,632 | INFO | [loss] policy_loss=-0.011842 value_loss=5.750009 buffer_size=0
+2025-11-11 18:21:47,633 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 18:21:53,229 | INFO | [multi_objective] weights={'satisfaction': 0.2287, 'load_balance': 0.7713}
+2025-11-11 19:39:17,540 | INFO | [loss] policy_loss=0.016122 value_loss=4.800030 buffer_size=0
+2025-11-11 19:39:17,541 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
+2025-11-11 19:39:23,943 | INFO | [multi_objective] weights={'satisfaction': 0.2258, 'load_balance': 0.7742}
+2025-11-11 19:39:30,598 | INFO | [loss] policy_loss=-0.040254 value_loss=4.722476 buffer_size=0
+2025-11-11 19:39:30,598 | INFO | [metrics] satisfaction=0.0000 load_balance=1.0000 samples=512
